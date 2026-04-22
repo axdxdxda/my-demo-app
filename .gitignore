@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.log
+zeabur-api.mjs
+zeabur-deploy.mjs
