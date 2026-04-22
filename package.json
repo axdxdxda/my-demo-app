@@ -1,0 +1,13 @@
+{
+  "name": "my-demo-app",
+  "version": "1.0.0",
+  "description": "AI 示範網站 - 部署到 Cloudflare & Zeabur",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
